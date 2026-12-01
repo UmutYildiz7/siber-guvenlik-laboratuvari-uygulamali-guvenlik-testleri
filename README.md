@@ -8,6 +8,7 @@ Hafta 10
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-01 at 15 03 40 (7)" src="https://github.com/user-attachments/assets/ea6db7d6-2888-4155-919d-0bc0ab96fc28" />
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-01 at 15 03 40 (8)" src="https://github.com/user-attachments/assets/171a9bd1-dfb3-4055-a372-1a7344a65eda" />
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-01 at 15 03 40 (5)" src="https://github.com/user-attachments/assets/68df237f-e724-47ee-b944-da389a7737ef" />
+<img width="2730" height="1536" alt="WhatsApp Image 2026-12-01 at 15 03 40 (13)" src="https://github.com/user-attachments/assets/c87e1fb8-10c5-4e1c-9bc8-c16b7da06a33" />
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-01 at 15 03 40 (6)" src="https://github.com/user-attachments/assets/adcda1ee-fdb7-47e0-990f-5d27148b9e20" />
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-01 at 15 03 40 (12)" src="https://github.com/user-attachments/assets/0697c2c9-18dc-4fc8-908e-b7238b2a4305" />
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-01 at 15 03 40 (10)" src="https://github.com/user-attachments/assets/30352311-ef87-4802-b7d5-c93daadb5dac"/>
