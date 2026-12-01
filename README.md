@@ -1,2 +1,2 @@
-# siber-g-venlik-laboratuvar--uygulamal--g-venlik-testleri
+# siber-guvenlik-laboratuvar-uygulamali-guvenlik-testleri
 SQL Injection, XSS, CSRF, IDOR, Clickjacking, Session Management güvenlik açıklarının kontrollü laboratuvar ortamında incelenmesi. Wireshark ile uygulamalı analiz.
